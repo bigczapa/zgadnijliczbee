@@ -128,7 +128,21 @@ public class Main {
         }
         System.out.println("Kolejna gra losujemy nowa liczbe");
         wylosowanaLiczba = random.nextInt(1, 100);
+//dry don't repeat yourself
+do{
+    System.out.println("Podaj liczbe");
+    zgadywanaLiczba = scanner.nextInt();
+    if (zgadywanaLiczba != wylosowanaLiczba){
 
+        if(zgadywanaLiczba>wylosowanaLiczba){
+            System.out.println("Wpisano za duzo");
+        }
+        else {
+            System.out.println("Wpisano za malo");
+        }
+
+}
+while (zgadywanaLiczba != wylosowanaLiczba)
 
     }
 }
